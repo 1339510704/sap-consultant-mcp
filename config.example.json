@@ -1,0 +1,13 @@
+{
+  "_comment": "复制本文件为 %USERPROFILE%\\.sapdev\\config.json 后填入真实值。该目录在仓库之外，不要提交任何真实凭证。",
+  "ashost": "CHANGE_ME_SAP_HOST",
+  "client": "100",
+  "port": "8000",
+  "user": "CHANGE_ME_USER",
+  "password": "CHANGE_ME_PASSWORD",
+  "sysnr": "00",
+  "ssl": "no",
+  "scheme": "http",
+  "lang": "ZH",
+  "system_type": "dev"
+}
